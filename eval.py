@@ -7,7 +7,7 @@
     python eval.py --engine new --rescore       # re-score saved outputs, no engine calls
     python eval.py --compare                    # results/comparison.md from all saved reports
 
-Outputs: results/<engine>_outputs.jsonl (raw), results/<engine>_report.json (metrics),
+Outputs: results/<engine>_eval_outputs.jsonl (raw), results/<engine>_report.json (metrics),
 scored against both the original labels and conversations.corrected.jsonl.
 """
 from __future__ import annotations
@@ -289,7 +289,8 @@ def main():
     load_env()
     RESULTS.mkdir(exist_ok=True)
     records = load(LABEL_SETS["original"])[: args.limit or None]
-    out_path, judge_path = RESULTS / f"{args.engine}_outputs.jsonl", RESULTS / f"{args.engine}_judgements.json"
+    # Not "<engine>_outputs.jsonl": baseline.py (incl. --mock) writes results/baseline_outputs.jsonl by default.
+    out_path, judge_path = RESULTS / f"{args.engine}_eval_outputs.jsonl", RESULTS / f"{args.engine}_judgements.json"
 
     if args.rescore:
         outputs = load(out_path)
