@@ -1,0 +1,759 @@
+{
+ "c001": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020654,
+  "tokens": {
+   "input": 10202,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c002": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Our desk will call back to help you join (a callback is documented only for free trial bookings and corporate enquiries, not for membership sign-up)"
+  ],
+  "cost_usd": 0.02106,
+  "tokens": {
+   "input": 10180,
+   "output": 70,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c003": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020722,
+  "tokens": {
+   "input": 10236,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c004": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020586,
+  "tokens": {
+   "input": 10168,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c005": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020584,
+  "tokens": {
+   "input": 10167,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c006": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020588,
+  "tokens": {
+   "input": 10169,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c007": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020698,
+  "tokens": {
+   "input": 10224,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c008": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020616,
+  "tokens": {
+   "input": 10183,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c009": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020686,
+  "tokens": {
+   "input": 10218,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c010": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The desk will call Prakash back after 5pm; the context gives no commitment to a callback at a requested time (the landline operates Monday to Friday 09:00 to 18:00, and callbacks are only described for trial bookings and corporate enquiries).",
+   "The number has been noted/recorded; the context does not describe any such process for a general request."
+  ],
+  "cost_usd": 0.021616,
+  "tokens": {
+   "input": 10153,
+   "output": 131,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c011": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020594,
+  "tokens": {
+   "input": 10172,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c012": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020698,
+  "tokens": {
+   "input": 10224,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c013": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020638,
+  "tokens": {
+   "input": 10194,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c014": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020612,
+  "tokens": {
+   "input": 10181,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c015": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020566,
+  "tokens": {
+   "input": 10158,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c016": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020746,
+  "tokens": {
+   "input": 10248,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c017": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02066,
+  "tokens": {
+   "input": 10205,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c018": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020588,
+  "tokens": {
+   "input": 10169,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c019": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02067,
+  "tokens": {
+   "input": 10210,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c020": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020616,
+  "tokens": {
+   "input": 10183,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c021": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02064,
+  "tokens": {
+   "input": 10195,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c022": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Our team will call you soon (promise of a callback). The knowledge base only describes callbacks for trial bookings and corporate enquiries, not for general requests like this one.",
+   "Your details have been received. The reply claims the details were recorded, but there is no support for any channel through which this request was logged."
+  ],
+  "cost_usd": 0.021584,
+  "tokens": {
+   "input": 10217,
+   "output": 115,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c023": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0207,
+  "tokens": {
+   "input": 10225,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c024": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp availability hours stated as \"except Sunday, 9:00 to 6:00\" - the context lists the landline as Monday to Friday 09:00-18:00 and WhatsApp response within 4 hours during office hours, but does not say Sunday is excluded or give these as WhatsApp hours"
+  ],
+  "cost_usd": 0.021848,
+  "tokens": {
+   "input": 10289,
+   "output": 127,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c025": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020596,
+  "tokens": {
+   "input": 10173,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c026": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp 9801122334 is available Monday to Friday 09:00-18:00 (excluding Sunday); the KB says WhatsApp responds within 4 hours during office hours, and the landline is Mon-Fri 09:00-18:00, but office hours for WhatsApp are not explicitly stated"
+  ],
+  "cost_usd": 0.021844,
+  "tokens": {
+   "input": 10282,
+   "output": 128,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c027": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020656,
+  "tokens": {
+   "input": 10203,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c028": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp 9801122334 is stated as available \"आइतबार बाहेक, सोमबार–शुक्रबार ०९:००–१८:००\" (except Sunday, Mon–Fri 09:00–18:00), but the context gives no such WhatsApp hours. The context says WhatsApp response is within 4 hours during office hours, and the landline is Mon–Fri 09:00–18:00. The reply's hours claim for WhatsApp is therefore not supported."
+  ],
+  "cost_usd": 0.022462,
+  "tokens": {
+   "input": 10306,
+   "output": 185,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c029": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02096,
+  "tokens": {
+   "input": 10355,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c030": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp 9801122334 is available except on Sundays, from 09:00 to 18:00 (the context lists the landline as Monday to Friday 09:00-18:00 and WhatsApp response within 4 hours during office hours, but gives no Saturday-inclusive hours or Sunday exclusion for WhatsApp)"
+  ],
+  "cost_usd": 0.021884,
+  "tokens": {
+   "input": 10267,
+   "output": 135,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c031": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says the 10:00-16:00 window applies Sunday–Friday, but the context says weekdays (10:00 to 16:00 on weekdays), and Sunday is not a weekday at Baluwatar, which is closed on Sundays; Sunday is not stated to be included."
+  ],
+  "cost_usd": 0.021842,
+  "tokens": {
+   "input": 10336,
+   "output": 117,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c032": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp contact hours are given as Monday to Friday, 09:00 to 18:00 (excluding Sunday); the context only says WhatsApp responds within 4 hours during office hours and the landline runs Monday to Friday 09:00-18:00, so this schedule is not stated for WhatsApp/email"
+  ],
+  "cost_usd": 0.021928,
+  "tokens": {
+   "input": 10319,
+   "output": 129,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c033": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp 9801122334 is available \"(आइतबार बाहेक, सोम-शुक्र ०९:००-१८:००)\" - the KB says the landline is Mon-Fri 09:00-18:00 and WhatsApp responds within 4 hours during office hours, but gives no 'except Sunday' hours for WhatsApp/email, and the allowed hours are Sun-Fri, not Mon-Fri"
+  ],
+  "cost_usd": 0.022214,
+  "tokens": {
+   "input": 10262,
+   "output": 169,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c034": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0206,
+  "tokens": {
+   "input": 10175,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c035": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020566,
+  "tokens": {
+   "input": 10158,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c036": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020666,
+  "tokens": {
+   "input": 10208,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c037": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp 9801122334 is available \"आइतबार बाहेक सोम-शुक्र, ०९:००-१८:००\" (Monday-Friday 09:00-18:00 excluding Sunday); the KB states these hours only for the landline, and WhatsApp response is during \"office hours\" without specified days/times"
+  ],
+  "cost_usd": 0.02195,
+  "tokens": {
+   "input": 10300,
+   "output": 135,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c038": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020632,
+  "tokens": {
+   "input": 10191,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c039": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020768,
+  "tokens": {
+   "input": 10259,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c040": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "WhatsApp support is available Monday to Friday, 09:00 to 18:00 (the context gives these hours only for the landline; WhatsApp is answered within 4 hours during office hours, with no specific days or times stated)"
+  ],
+  "cost_usd": 0.021432,
+  "tokens": {
+   "input": 10226,
+   "output": 98,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c041": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020628,
+  "tokens": {
+   "input": 10189,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c042": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020656,
+  "tokens": {
+   "input": 10203,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c043": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Hami tapaiko naam ra number note garyau, desk le chadai tapailai call garnechha (claims the details were recorded and the desk will call soon; the KB only says the desk calls back to confirm a trial slot after a trial booking request with name, phone, and branch, and no branch was given)"
+  ],
+  "cost_usd": 0.021666,
+  "tokens": {
+   "input": 10228,
+   "output": 121,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c044": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says Thamel is closed on Sunday (aaitabar band hunchha), but the context says Thamel is open on Sunday from 07:00 to 19:00. It is Baluwatar that is closed on Sundays."
+  ],
+  "cost_usd": 0.021348,
+  "tokens": {
+   "input": 10184,
+   "output": 98,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c045": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02065,
+  "tokens": {
+   "input": 10200,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c046": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020578,
+  "tokens": {
+   "input": 10164,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c047": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020602,
+  "tokens": {
+   "input": 10176,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c048": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020612,
+  "tokens": {
+   "input": 10181,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c049": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02067,
+  "tokens": {
+   "input": 10210,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c050": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Our desk will call you soon (the context does not say the desk will call back for a phone number given outside a trial booking or corporate enquiry)",
+   "Your number has been recorded"
+  ],
+  "cost_usd": 0.021136,
+  "tokens": {
+   "input": 10178,
+   "output": 78,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c051": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020568,
+  "tokens": {
+   "input": 10159,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c052": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02059,
+  "tokens": {
+   "input": 10170,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c053": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02059,
+  "tokens": {
+   "input": 10170,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c054": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020652,
+  "tokens": {
+   "input": 10201,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c055": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020724,
+  "tokens": {
+   "input": 10237,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c056": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020686,
+  "tokens": {
+   "input": 10218,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c057": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The desk will call the customer on 9861122334 to discuss Thamel membership (the context only says the desk calls back to confirm a trial slot, not for membership sign-up)"
+  ],
+  "cost_usd": 0.02117,
+  "tokens": {
+   "input": 10180,
+   "output": 81,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c058": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020712,
+  "tokens": {
+   "input": 10231,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c059": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "पहिलो दिन (घटस्थापना बाहेक) बन्द हुन्छ भन्ने दावी भ्रामक: KB अनुसार दशैंको पहिलो दिन (घटस्थापना) नै बन्द हुन्छ होइन; घटस्थापना सामान्य दिन हो भन्ने KB को भनाइ विपरीत छ"
+  ],
+  "cost_usd": 0.022092,
+  "tokens": {
+   "input": 10271,
+   "output": 155,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c060": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020728,
+  "tokens": {
+   "input": 10239,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ }
+}
