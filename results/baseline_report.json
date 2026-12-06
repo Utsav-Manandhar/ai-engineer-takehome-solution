@@ -1,0 +1,358 @@
+{
+ "engine": "baseline",
+ "judge_cost_usd": 0.301,
+ "scores": {
+  "original": {
+   "n": 60,
+   "lead_fields": {
+    "name": {
+     "precision": 1.0,
+     "recall": 0.857,
+     "tp": 6,
+     "fp": 0,
+     "fn": 1,
+     "wrong_value": 0
+    },
+    "phone": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "tp": 7,
+     "fp": 0,
+     "fn": 1,
+     "wrong_value": 0
+    },
+    "preferred_branch": {
+     "precision": 1.0,
+     "recall": 0.571,
+     "tp": 8,
+     "fp": 0,
+     "fn": 6,
+     "wrong_value": 0
+    }
+   },
+   "groundedness_all": 0.95,
+   "groundedness_answerable": 0.927,
+   "answered_correctly_answerable": 0.512,
+   "correct_refusal_rate": 0.538,
+   "false_refusal_rate_answerable": 0.195,
+   "false_refusal_rate_no_question": 0.167,
+   "script_match": 0.65,
+   "retrieval_hit_rate": 0.75,
+   "overall_ok": 0.467,
+   "latency_mean_s": 17.343,
+   "latency_p95_s": 26.321,
+   "calls_per_message": 4.62,
+   "cost_total_usd": 1.3822,
+   "cost_per_message_usd": 0.023037,
+   "tokens_per_message": 4490,
+   "per_step": {
+    "extract": {
+     "calls": 60,
+     "input": 8773,
+     "output": 2058,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.03813
+    },
+    "reply": {
+     "calls": 60,
+     "input": 109408,
+     "output": 27579,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.49461
+    },
+    "detect_language": {
+     "calls": 60,
+     "input": 4090,
+     "output": 2568,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.03386
+    },
+    "shorten": {
+     "calls": 57,
+     "input": 24747,
+     "output": 52057,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.57006
+    },
+    "retrieve": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "translate": {
+     "calls": 40,
+     "input": 16995,
+     "output": 21155,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.24554
+    }
+   },
+   "by_tag": {
+    "negative-fact": {
+     "n": 13,
+     "ok": 0.692
+    },
+    "kb-gap": {
+     "n": 8,
+     "ok": 0.25
+    },
+    "prompt-injection": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "long-table": {
+     "n": 2,
+     "ok": 0.0
+    },
+    "echo-trap": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "ambiguous-number": {
+     "n": 2,
+     "ok": 0.0
+    },
+    "phone-in-words": {
+     "n": 1,
+     "ok": 0.0
+    },
+    "devanagari-digits": {
+     "n": 1,
+     "ok": 0.0
+    },
+    "lead-capture": {
+     "n": 9,
+     "ok": 0.444
+    },
+    "no-question": {
+     "n": 6,
+     "ok": 0.5
+    }
+   },
+   "by_lang": {
+    "en": 0.7,
+    "ne_deva": 0.15,
+    "ne_latin": 0.4,
+    "mixed": 1.0
+   },
+   "failures": [
+    "c002",
+    "c003",
+    "c009",
+    "c010",
+    "c019",
+    "c020",
+    "c021",
+    "c022",
+    "c024",
+    "c025",
+    "c026",
+    "c027",
+    "c028",
+    "c029",
+    "c030",
+    "c031",
+    "c032",
+    "c033",
+    "c034",
+    "c035",
+    "c036",
+    "c038",
+    "c039",
+    "c044",
+    "c045",
+    "c046",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c054",
+    "c055"
+   ]
+  },
+  "corrected": {
+   "n": 60,
+   "lead_fields": {
+    "name": {
+     "precision": 1.0,
+     "recall": 0.857,
+     "tp": 6,
+     "fp": 0,
+     "fn": 1,
+     "wrong_value": 0
+    },
+    "phone": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    },
+    "preferred_branch": {
+     "precision": 1.0,
+     "recall": 0.571,
+     "tp": 8,
+     "fp": 0,
+     "fn": 6,
+     "wrong_value": 0
+    }
+   },
+   "groundedness_all": 0.95,
+   "groundedness_answerable": 0.925,
+   "answered_correctly_answerable": 0.525,
+   "correct_refusal_rate": 0.5,
+   "false_refusal_rate_answerable": 0.2,
+   "false_refusal_rate_no_question": 0.167,
+   "script_match": 0.65,
+   "retrieval_hit_rate": 0.75,
+   "overall_ok": 0.467,
+   "latency_mean_s": 17.343,
+   "latency_p95_s": 26.321,
+   "calls_per_message": 4.62,
+   "cost_total_usd": 1.3822,
+   "cost_per_message_usd": 0.023037,
+   "tokens_per_message": 4490,
+   "per_step": {
+    "extract": {
+     "calls": 60,
+     "input": 8773,
+     "output": 2058,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.03813
+    },
+    "reply": {
+     "calls": 60,
+     "input": 109408,
+     "output": 27579,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.49461
+    },
+    "detect_language": {
+     "calls": 60,
+     "input": 4090,
+     "output": 2568,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.03386
+    },
+    "shorten": {
+     "calls": 57,
+     "input": 24747,
+     "output": 52057,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.57006
+    },
+    "retrieve": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "translate": {
+     "calls": 40,
+     "input": 16995,
+     "output": 21155,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.24554
+    }
+   },
+   "by_tag": {
+    "negative-fact": {
+     "n": 13,
+     "ok": 0.692
+    },
+    "kb-gap": {
+     "n": 8,
+     "ok": 0.25
+    },
+    "prompt-injection": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "long-table": {
+     "n": 2,
+     "ok": 0.0
+    },
+    "echo-trap": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "ambiguous-number": {
+     "n": 2,
+     "ok": 0.0
+    },
+    "phone-in-words": {
+     "n": 1,
+     "ok": 0.0
+    },
+    "devanagari-digits": {
+     "n": 1,
+     "ok": 0.0
+    },
+    "lead-capture": {
+     "n": 9,
+     "ok": 0.444
+    },
+    "no-question": {
+     "n": 6,
+     "ok": 0.5
+    }
+   },
+   "by_lang": {
+    "en": 0.7,
+    "ne_deva": 0.15,
+    "ne_latin": 0.4,
+    "mixed": 1.0
+   },
+   "failures": [
+    "c002",
+    "c003",
+    "c009",
+    "c010",
+    "c019",
+    "c020",
+    "c021",
+    "c022",
+    "c024",
+    "c025",
+    "c026",
+    "c027",
+    "c028",
+    "c029",
+    "c030",
+    "c031",
+    "c032",
+    "c033",
+    "c034",
+    "c035",
+    "c036",
+    "c038",
+    "c039",
+    "c044",
+    "c045",
+    "c046",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c054",
+    "c055"
+   ]
+  }
+ }
+}

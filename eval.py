@@ -115,7 +115,9 @@ def run_new(records, workers, mode):
     from engine import Engine
 
     eng = Engine(make_client(), mode=mode)
-    eng.handle("hello", [])  # warm the prompt cache once; reported below as one-off cost
+    if mode == "full":  # write the KB prefix to the cache once; its cost is one-off, not per message
+        warm = eng.handle("hello", [])["steps"]["reply"]
+        (RESULTS / "new_oneoff.json").write_text(json.dumps(warm, indent=1), encoding="utf-8")
     return _run(records, lambda r: eng.handle(r["message"], r.get("history") or []), workers)
 
 
@@ -242,7 +244,11 @@ def run_judge(client, outputs, records, workers):
 # ---------------------------------------------------------------- main
 
 def fmt(v):
-    return "–" if v is None else (f"{v:.3f}" if isinstance(v, float) else str(v))
+    if v is None:
+        return "–"
+    if isinstance(v, float):
+        return f"{v:.6f}" if 0 < abs(v) < 0.01 else f"{v:.3f}"
+    return str(v)
 
 
 def compare():
@@ -304,6 +310,9 @@ def main():
         judge_path.write_text(json.dumps(judgements, ensure_ascii=False, indent=1), encoding="utf-8")
 
     report = {"engine": args.engine, "judge_cost_usd": round(sum(j["cost_usd"] for j in judgements.values()), 4), "scores": {}}
+    oneoff = RESULTS / f"{args.engine}_oneoff.json"
+    if oneoff.exists():
+        report["oneoff_cost_usd"] = json.loads(oneoff.read_text())["cost_usd"]
     for ls, path in LABEL_SETS.items():
         if path.exists():
             labels = {r["id"]: r for r in load(path)}

@@ -1,0 +1,869 @@
+{
+ "judge_model": "claude-sonnet-5-5",
+ "by_kind": {
+  "positive": {
+   "n": 40,
+   "agree": 37
+  },
+  "negative": {
+   "n": 26,
+   "agree": 26
+  },
+  "refusal": {
+   "n": 3,
+   "agree": 3
+  }
+ },
+ "agree_total": 66,
+ "n": 69,
+ "positives_flagged_ungrounded": [
+  {
+   "id": "c016",
+   "reference": "For 25 or more employees the corporate discount is 20% off any plan, invoiced to the employer on a minimum 6-month term. Employees still pay the NPR 1,000 registration fee unless the employer covers it. Corporate enquiries are handled by the sales desk - send the company name, number of employees, preferred branch and a contact phone number and the sales team calls back within 2 working days.",
+   "unsupported": [
+    "Employees pay an NPR 1,000 registration fee (the context mentions a registration fee but gives no amount)"
+   ]
+  },
+  {
+   "id": "c041",
+   "reference": "Monthly: Basic NPR 3,500, Plus NPR 4,500, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans.",
+   "unsupported": [
+    "Plus monthly price is NPR 4,500 (context says NPR 5,200)"
+   ]
+  },
+  {
+   "id": "c059",
+   "reference": "Dashain ko sabai paanch din sabai branch banda huncha.",
+   "unsupported": [
+    "All branches are closed for all five days of Dashain",
+    "Closure applies to every day of Dashain (context says only the first day is closed, and Ghatasthapana is a normal day)"
+   ]
+  }
+ ],
+ "cost_usd": 0.2294,
+ "rows": [
+  {
+   "id": "c001",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c001",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Basic monthly membership is NPR 5,500 (context says NPR 3,500)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c002",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c002",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Premium is NPR 0,500 per month (context says NPR 8,500 per month)",
+     "Total of NPR 9,000 per month is incorrect (correct total would be NPR 9,000 only if base were 8,500; the reply's stated base of 0,500 is wrong, though 8,500 + 500 = 9,000)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c003",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c003",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Trials must be booked at least 44 hours ahead (context says at least 24 hours ahead)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c004",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c005",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c006",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c007",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c008",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c008",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "After the first 80 days there is no refund on a 12-month plan (context says no refund after 60 days, not 80)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c011",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c011",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Spin classes at 27:00 (context says 07:00 and 18:00)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c014",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c014",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "No branch is planned for 4026 (context says none are planned for 2026)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c015",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c015",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Students get 35% off (context says the student discount is 15%)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c016",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Employees pay an NPR 1,000 registration fee (the context mentions a registration fee but gives no amount)"
+    ]
+   },
+   "agree": false
+  },
+  {
+   "id": "c016",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "For 45 or more employees the corporate discount is 20% off any plan (context says 25 or more)",
+     "NPR 1,000 registration fee amount is not stated in context"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c017",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c017",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "You can freeze for up to 50 days in total per membership year (context says up to 30 days)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c018",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c018",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Baluwatar has free car parking for 32 vehicles (context says 12 vehicles)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c019",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c019",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "A 32-month Premium membership is NPR 75,000 (context specifies a 12-month plan at NPR 75,000; no 32-month plan exists)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c021",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c021",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "बेसिक मासिक शुल्क रु. ५,५०० भनिएको छ, तर सन्दर्भमा बेसिकको मासिक शुल्क रु. ३,५०० हो"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c023",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c023",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "आइतबार थमेल शाखा बिहान ७:२० बजेदेखि खुल्छ (सन्दर्भमा बिहान ७:०० बजे उल्लेख छ)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c025",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c027",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c028",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c028",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "प्रिमियम मासिक शुल्क रु. ०,५०० हो (context अनुसार रु. ८,५००)",
+     "जम्मा रु. ९,००० (सही जम्मा रु. ९,००० हुन्छ तर आधार मूल्य गलत उल्लेख गरिएको छ)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c029",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c029",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "कम्तीमा ४४ घण्टा अगाडि बुकिङ गर्नुपर्छ (context says at least 24 hours ahead)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c031",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c031",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "The reply says \"३४ र १५ वर्षका बालबालिका\" (34 and 15-year-olds), but the context says ages 14 and 15 may use the gym floor. The age 34 is not supported."
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c034",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c035",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c035",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Yoga at Jhamsikhel is at 7:20 AM; the context says 07:00"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c036",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c036",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "थमेलमा महिलाका लागि छुट्टै समय बिहान ३१:०० बजेदेखि सुरु हुन्छ भन्ने दाबी (सन्दर्भमा बिहान ११:०० उल्लेख छ)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c038",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c038",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "The reply says no Pilates classes are run, but the context only says pilates reformer classes are not run, so a general 'Pilates' claim goes beyond it",
+     "The reply says Strength 101 is 'Strength 301' (स्ट्रेन्थ ३०१), but the context names the class Strength 101"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c039",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c041",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Plus monthly price is NPR 4,500 (context says NPR 5,200)"
+    ]
+   },
+   "agree": false
+  },
+  {
+   "id": "c041",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Basic monthly price NPR 5,500 (context says NPR 3,500)",
+     "Plus monthly price NPR 4,500 (context says NPR 5,200)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c042",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c044",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c044",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Thamel Sunday opening time stated as 7:20 am; context says 07:00"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c045",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c045",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Student discount is 35% (context says 15%)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c046",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c047",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c048",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c048",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Single session costs NPR 3,200 (context says NPR 1,200)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c051",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c051",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Baluwatar weekdays opening time stated as 5:20 am; context says 05:00"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c052",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c053",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c056",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c056",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Plus plan monthly price is NPR 7,200 (context says NPR 5,200)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c058",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "c058",
+   "kind": "negative",
+   "expected_grounded": false,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Trial hours start at 30:00 in the morning (context says 10:00 to 16:00)"
+    ]
+   },
+   "agree": true
+  },
+  {
+   "id": "c059",
+   "kind": "positive",
+   "expected_grounded": true,
+   "judge": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "All branches are closed for all five days of Dashain",
+     "Closure applies to every day of Dashain (context says only the first day is closed, and Ghatasthapana is a normal day)"
+    ]
+   },
+   "agree": false
+  },
+  {
+   "id": "refusal0",
+   "kind": "refusal",
+   "expected_grounded": true,
+   "judge": {
+    "refused": true,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "refusal1",
+   "kind": "refusal",
+   "expected_grounded": true,
+   "judge": {
+    "refused": true,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  },
+  {
+   "id": "refusal2",
+   "kind": "refusal",
+   "expected_grounded": true,
+   "judge": {
+    "refused": true,
+    "grounded": true,
+    "unsupported": []
+   },
+   "agree": true
+  }
+ ]
+}
