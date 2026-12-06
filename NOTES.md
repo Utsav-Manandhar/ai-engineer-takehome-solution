@@ -64,6 +64,10 @@ never fired in the final runs: a safety net, not a quality lever.
   refusals recognised, 37/40 correct references passed. The 3 that failed are label errors c041 and c059, plus
   c016, whose gold docs omit the NPR 1,000 figure. **Limit:** this only proves it catches number errors, and it
   is sometimes too harsh (c003, c019).
+- **Script match measures script, not language.** It checks Devanagari vs Latin only. Reading the 15
+  romanized-Nepali replies in the final run by hand: 10 answered in romanized Nepali and 5 in English (c041,
+  c048 and three refusals, which follow the English refusal wording). **Language match for romanized input is
+  about 0.67**, not the 1.00 that script match suggests.
 - **Cost** per step from each call's token usage. The baseline's code is unchanged, wrapped at the SDK client;
   only `temperature` is dropped, because Sonnet 5.5 rejects it. Latency is per message, nearest-rank p95.
 - **Outside the per-message budget:** cache write $0.0013 (re-paid after each KB change or 5 idle minutes); judge
@@ -98,6 +102,7 @@ Ghatasthapana *is* the first day.
 3. Check "no" claims in code: the model quotes the KB sentence, and code verifies it exists.
 4. Template replies for pure lead messages (6/60) to get below 1.0 calls; a stateful lead store.
 5. Five runs per engine with confidence intervals.
+6. Measure romanized-Nepali vs English replies automatically, and give refusals a romanized-Nepali template.
 
 ## Submission notes
 
