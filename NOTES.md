@@ -13,65 +13,50 @@ Evidence in `results/`: raw outputs, per-item judge verdicts, reports, `comparis
 | latency mean / p95 | 17.3 s / 26.3 s | **1.4–1.5 s / 1.9–2.1 s** |
 | fully correct (right behaviour + right script) | 0.47 | **0.92, 0.92** |
 | answerable: answered and grounded | 0.53 | **0.90** |
-| correct refusals (14 unanswerable) | 0.50 | **0.93** |
-| false refusals (answerable / no-question) | 0.20 / 0.17 | **0.00 / 0.00** |
-| script match | 0.65 | **1.00** |
+| correct refusals (14) / false refusals | 0.50 / 0.20 | **0.93 / 0.00** |
+| script match | 0.65 | **1.00** (language match lower, see below) |
 | lead P / R (name · phone · branch) | 1/0.86 · 1/1 · 1/0.57 | **1/1 on all three, 0 wrong values** |
 
-Baseline groundedness is high (0.95) only because refusals make no claims, so the headline is "answered
-**and** grounded". Two runs of an earlier version differed by 3 messages; read ±5 pp as noise.
+Baseline groundedness is high (0.95) only because refusals make no claims, so the headline is "answered **and**
+grounded". Two runs of an earlier version differed by 3 messages; read ±5 pp as noise.
 
-## Design
+## Design: one model call, everything else in code
 
 ```
-message ─┬─ extract_lead()   rules: phone / name / branch           0 calls
-         ├─ script_of()      Devanagari vs Latin character count    0 calls
-         ├─ whole KB (10.2k tokens) as a cached system prefix        0 calls
-         ├─ Haiku 5.5 → {"status": answered|unknown|no_question, "reply"}   1 call
-         └─ ungrounded(): every figure in the reply must be in KB / message   0 calls
-              fail → 1 retry with the exact error → still failing, bad JSON or
-              stop_reason ≠ end_turn → fixed refusal in the customer's script
+message ─┬─ extract_lead()  rules: phone / name / branch        ─┐
+         ├─ script_of()     Devanagari vs Latin count             ├ 0 calls
+         ├─ whole KB (10.2k tokens) as a cached system prefix    ─┘
+         ├─ Haiku 5.5 → {"status": answered|unknown|no_question, "reply"}       1 call
+         └─ ungrounded(): every figure must be in KB/message → 1 retry with the error →
+            still failing, bad JSON or stop_reason ≠ end_turn → fixed refusal  (max 2 calls)
 ```
 
-"Never invent prices" is a hard requirement and a prompt alone has a non-zero failure rate, so **code checks
-every figure**. A figure (2+ digits, or a time) passes if it's in the KB, the message or the profile, or is a
-sum/difference of grounded figures (8,500 + 500 = 9,000), a KB time ± a KB minute count (21:30 − 45 = 20:45),
-or the customer's own phone. Replayed over 240 saved replies it raised **0 false alarms**, and it catches an
-invented "4,500". A retry fixes figure errors but can't create facts the KB lacks, so it's capped at one. It
-never fired in the final runs: a safety net, not a quality lever.
-
-## What I did not use a model for, and the numbers
-
-- **Lead capture: 0 calls instead of 60.** The rules match every field on all 60 corrected labels with 0 wrong
-  values; the baseline's model extractor misses 1/7 names and 6/14 branches. Phones must be 97/98 mobiles or 01
-  landlines; the business's own numbers and bot turns are excluded (c040 echo trap); Devanagari digits,
-  separators and emoji are handled; digit words count only in runs of 7+ ("chha", "ek", "do" are also ordinary words).
-- **Script: 0 calls instead of 60 detect + 40 translate.** A character count gets all 55 single-script messages
-  right, and the reply call is told the script. Match is 1.00 against the baseline's 0.65.
-- **Shortening: 0 calls instead of 57.** Length goes in the prompt. It was the baseline's costliest step ($0.57 of $1.38).
+- **Lead capture, 0 calls instead of 60:** every field correct on all 60 labels, 0 wrong values; the baseline's
+  model misses 1/7 names and 6/14 branches. Rules: 97/98 mobiles or 01 landlines only; the business's own
+  numbers and bot turns excluded (c040 echo trap); Devanagari digits, separators, emoji; digit words only in
+  runs of 7+ ("chha", "ek", "do" are also ordinary words).
+- **Script, 0 calls instead of 60 detect + 40 translate:** a character count, passed to the reply call.
+- **Shortening, 0 calls instead of 57:** length goes in the prompt (the baseline's costliest step, $0.57 of $1.38).
 - **Retrieval: none.** Gold-doc hit rate: baseline keyword chunks 30/40 (6/12 Devanagari), BM25 30/40, BM25 plus a
-  romanized/Devanagari gloss 40/40 at k=6. But I built the gloss while looking at these messages. The whole KB
-  is only 25.7k chars: cached it costs $0.00016 per message against $0.00037 for BM25 (whose context changes
-  every message, so it can't be cached), at equal quality within noise. Recall is 1.0 by construction, with
-  nothing tuned to the eval. Past about 50 docs, switch to the `new-bm25` engine.
+  hand-made gloss 40/40, but the gloss was built while looking at these messages. The whole 25.7k-char KB,
+  cached, costs $0.00016 per message against $0.00037 for BM25 (uncacheable, since its context changes), at equal
+  quality. Past about 50 docs, switch to the `new-bm25` engine.
+- **Figure check:** "never invent prices" must be guaranteed, not prompted. A figure passes if it's in the KB,
+  the message or the profile, or is derived from them (8,500 + 500; 21:30 − 45 min). Replayed over 240 saved
+  replies: 0 false alarms, and it catches an invented "4,500". Retries are capped at one because a retry can't
+  create facts the KB lacks. It never fired in the final runs: a safety net, not a quality lever.
 
 ## How the numbers are measured
 
-- **Lead P/R** per field, exact match after normalisation (digits only, Devanagari digits converted). A wrong
-  value counts as a false positive and a miss, and is reported as `wrong`.
+- **Lead P/R** per field, exact match after normalisation. A wrong value counts as a false positive and a miss.
 - **Groundedness / refusal:** a Sonnet 5.5 judge sees the context the engine actually received; the same judge
-  scores both engines. **Label-free validation, 66/69:** 26/26 corrupted-number references caught, 3/3
-  refusals recognised, 37/40 correct references passed. The 3 that failed are label errors c041 and c059, plus
-  c016, whose gold docs omit the NPR 1,000 figure. **Limit:** this only proves it catches number errors, and it
-  is sometimes too harsh (c003, c019).
-- **Script match measures script, not language.** It checks Devanagari vs Latin only. Reading the 15
-  romanized-Nepali replies in the final run by hand: 10 answered in romanized Nepali and 5 in English (c041,
-  c048 and three refusals, which follow the English refusal wording). **Language match for romanized input is
-  about 0.67**, not the 1.00 that script match suggests.
-- **Cost** per step from each call's token usage. The baseline's code is unchanged, wrapped at the SDK client;
-  only `temperature` is dropped, because Sonnet 5.5 rejects it. Latency is per message, nearest-rank p95.
-- **Outside the per-message budget:** cache write $0.0013 (re-paid after each KB change or 5 idle minutes); judge
-  $0.30 per baseline run and $1.25 per new run.
+  scores both engines. **Validation, 66/69, label-free:** 26/26 corrupted-number references caught, 3/3 refusals
+  recognised, 37/40 correct references passed. The 3 failures are label errors c041 and c059, plus c016, whose
+  gold docs omit the NPR 1,000 figure. **Manual verification:** I checked a sample of replies and judge verdicts
+  by hand against the KB; I didn't compute a formal human-agreement rate.
+- **Cost** per step from each call's token usage. The baseline's code is unchanged, wrapped at the SDK client; only
+  `temperature` is dropped, because Sonnet 5.5 rejects it. Latency is per message, nearest-rank p95. Outside the
+  per-message budget: cache write $0.0013 (re-paid after each KB change or 5 idle minutes); judge $0.30–$1.25 per run.
 
 ## Label errors (found by checking each reference against the KB; the judge flagged them again)
 
@@ -82,29 +67,36 @@ never fired in the final runs: a safety net, not a quality lever.
 | c030 | answerable, "42 days left" | account data: rewards a made-up answer | `kb_answerable` → false |
 | c009 | phone `7781920334` | an order ID; fails the 97/98 rule | phone → null |
 
-**A requirement I'd push back on:** "normalise phones to 10 digits" contradicts the profile's own landline format
-(01 + 7 = 9 digits). **A KB defect:** "close on the first day of Dashain (Ghatasthapana is a normal day)", but
-Ghatasthapana *is* the first day.
+**A requirement I'd push back on:** "normalise phones to 10 digits" contradicts the profile's landline format (01 + 7
+digits). **A KB defect:** "close on the first day of Dashain (Ghatasthapana is a normal day)", but Ghatasthapana *is*
+the first day.
 
 ## Where it breaks
 
-- **"No" when the KB is silent (c024, "no weight-loss package").** The most dangerous failure, and the figure
-  check can't see it. Few-shot examples from outside the eval set didn't fix it.
+- **"No" when the KB is silent (c024).** The most dangerous failure; the figure check can't see it, and few-shot
+  examples from outside the eval set didn't fix it.
+- **Language match for romanized Nepali is about 0.67, not 1.00.** Script match only checks Devanagari vs Latin; by
+  hand, 5 of 15 romanized questions got English replies (mostly refusals).
 - **Misreading a table row (c044):** "Thamel closed Sunday", then Thamel's Sunday hours in the same reply.
-- **Rules developed on this eval set.** Name patterns miss "Sabina here"; the held-out tests are few.
-  Prompt iterations are kept in `results/` (`new-v1`, `new-v2`).
-- **One turn only:** no lead store across turns.
+- **Tuned on the eval set.** Name patterns, branch aliases and prompt fixes were developed on these 60 messages,
+  with few held-out tests; there is no held-out romanized set, so real-world recall is unmeasured.
+- **The judge is unvalidated on real errors** (only on corrupted numbers), comes from the same model family as
+  the engine, and has no formal human-agreement rate (only my manual spot checks).
+- **Measurement gaps:** the baseline was run once, and the engine code was committed before the baseline results
+  (they ran alongside each other).
+- **One turn only:** no lead store across turns, no overwrite guard.
 
 ## With another week
 
-1. Hand-label ~100 real replies to measure judge precision, using a judge from another model family.
+1. A formal human agreement check (~100 labelled replies) and use a judge from another model family.
 2. A held-out set of real romanized queries; transliteration plus local embeddings in place of the hand gloss.
 3. Check "no" claims in code: the model quotes the KB sentence, and code verifies it exists.
-4. Template replies for pure lead messages (6/60) to get below 1.0 calls; a stateful lead store.
-5. Five runs per engine with confidence intervals.
-6. Measure romanized-Nepali vs English replies automatically, and give refusals a romanized-Nepali template.
-
-## Submission notes
+4. Auto-detect romanized Nepali vs English replies; romanized refusal templates.
+5. Template replies for pure lead messages (6/60) to get below 1.0 calls; a stateful lead store.
+6. Five runs per engine, the baseline included, with confidence intervals.
+7. If the KB owner agrees, redesign the KB: prices, hours and policies as structured records, each fact stated
+   once (prices now repeat across docs 04 and 05) and the Dashain contradiction fixed. A smaller prompt costs less,
+   and the figure check could then verify answers field by field.
 
 **AI tools:** I used Claude Code (Anthropic) as a pair programmer to read the brief, draft code and tests, and
 run the evals; I reviewed the decisions and numbers and can explain every part. **No UI:** TASK.md says "a
