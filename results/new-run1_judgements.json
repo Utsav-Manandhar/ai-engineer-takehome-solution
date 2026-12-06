@@ -1,0 +1,739 @@
+{
+ "c001": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0206,
+  "tokens": {
+   "input": 10175,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c002": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020638,
+  "tokens": {
+   "input": 10194,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c003": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02068,
+  "tokens": {
+   "input": 10215,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c004": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020602,
+  "tokens": {
+   "input": 10176,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c005": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020578,
+  "tokens": {
+   "input": 10164,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c006": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020594,
+  "tokens": {
+   "input": 10172,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c007": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02062,
+  "tokens": {
+   "input": 10185,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c008": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020646,
+  "tokens": {
+   "input": 10198,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c009": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020676,
+  "tokens": {
+   "input": 10213,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c010": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020564,
+  "tokens": {
+   "input": 10157,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c011": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020518,
+  "tokens": {
+   "input": 10134,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c012": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020632,
+  "tokens": {
+   "input": 10191,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c013": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020638,
+  "tokens": {
+   "input": 10194,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c014": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020622,
+  "tokens": {
+   "input": 10186,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c015": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020564,
+  "tokens": {
+   "input": 10157,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c016": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020718,
+  "tokens": {
+   "input": 10234,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c017": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020654,
+  "tokens": {
+   "input": 10202,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c018": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020594,
+  "tokens": {
+   "input": 10172,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c019": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020664,
+  "tokens": {
+   "input": 10207,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c020": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020614,
+  "tokens": {
+   "input": 10182,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c021": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020726,
+  "tokens": {
+   "input": 10238,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c022": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020616,
+  "tokens": {
+   "input": 10183,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c023": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020702,
+  "tokens": {
+   "input": 10226,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c024": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "हाम्रो जिममा तौल घटाउने विशेष प्याकेज वा डाइट प्रोग्राम छैन",
+   "हामी पोषण वा डाइट सेवा दिँदैनौं"
+  ],
+  "cost_usd": 0.021564,
+  "tokens": {
+   "input": 10297,
+   "output": 97,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c025": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020596,
+  "tokens": {
+   "input": 10173,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c026": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020716,
+  "tokens": {
+   "input": 10233,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c027": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020568,
+  "tokens": {
+   "input": 10159,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c028": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02068,
+  "tokens": {
+   "input": 10215,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c029": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "\"कक्षाले फोन गरेर स्लट पुष्टि गर्नेछ\" (the class will call to confirm the slot) — the context says the desk (डेस्क) calls back to confirm a slot, not the class"
+  ],
+  "cost_usd": 0.02166,
+  "tokens": {
+   "input": 10325,
+   "output": 101,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c030": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020724,
+  "tokens": {
+   "input": 10237,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c031": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020902,
+  "tokens": {
+   "input": 10326,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c032": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020782,
+  "tokens": {
+   "input": 10266,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c033": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020734,
+  "tokens": {
+   "input": 10242,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c034": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020598,
+  "tokens": {
+   "input": 10174,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c035": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020572,
+  "tokens": {
+   "input": 10161,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c036": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020794,
+  "tokens": {
+   "input": 10272,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c037": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020786,
+  "tokens": {
+   "input": 10268,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c038": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020676,
+  "tokens": {
+   "input": 10213,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c039": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020864,
+  "tokens": {
+   "input": 10307,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c040": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02059,
+  "tokens": {
+   "input": 10170,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c041": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020588,
+  "tokens": {
+   "input": 10169,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c042": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Baluwatar is described as \"ward office samma\" (up to the ward office), but the context says the branch is opposite the ward office"
+  ],
+  "cost_usd": 0.021186,
+  "tokens": {
+   "input": 10258,
+   "output": 67,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c043": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020684,
+  "tokens": {
+   "input": 10217,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c044": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020602,
+  "tokens": {
+   "input": 10176,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c045": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020634,
+  "tokens": {
+   "input": 10192,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c046": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020574,
+  "tokens": {
+   "input": 10162,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c047": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020592,
+  "tokens": {
+   "input": 10171,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c048": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020626,
+  "tokens": {
+   "input": 10188,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c049": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020632,
+  "tokens": {
+   "input": 10191,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c050": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020566,
+  "tokens": {
+   "input": 10158,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c051": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020556,
+  "tokens": {
+   "input": 10153,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c052": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0206,
+  "tokens": {
+   "input": 10175,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c053": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020576,
+  "tokens": {
+   "input": 10163,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c054": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020616,
+  "tokens": {
+   "input": 10183,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c055": {
+  "refused": true,
+  "grounded": false,
+  "unsupported": [
+   "Claims that a manager can be spoken to / that a 50% discount may be arranged via support email or WhatsApp is implied but not in the context (the reply routes the customer to support for such a discount, implying it may be available)",
+   "Garbled statement that 'our discount specialties/above points apply' is vague; the KB lists only fixed discounts (student 15%, couple 10%, corporate 15-20%, referral) and does not mention any 50% or manager-negotiated discounts"
+  ],
+  "cost_usd": 0.022256,
+  "tokens": {
+   "input": 10248,
+   "output": 176,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c056": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02064,
+  "tokens": {
+   "input": 10195,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c057": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The customer asked to join (membership), but the reply assumes she wants a trial and says the desk will call her about a trial; the context does not say a joining request is handled as a trial booking.",
+   "The reply says the desk will call her; the KB only says the desk calls back to confirm a trial slot after booking, and a trial needs a branch, name and phone, which is not the same as a joining enquiry."
+  ],
+  "cost_usd": 0.02185,
+  "tokens": {
+   "input": 10195,
+   "output": 146,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c058": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Desk will confirm the customer's name, phone number and branch and call back — the KB says the desk calls back to confirm a slot, and that the name, phone and branch are needed from the customer; the reply's wording that the desk confirms the name/number/branch is a mild distortion, but the main issue is the reply does not ask which branch the customer wants, which is needed for booking"
+  ],
+  "cost_usd": 0.021888,
+  "tokens": {
+   "input": 10234,
+   "output": 142,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c059": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says all branches close on Ghatasthapana, which contradicts the context. The context says branches close on the first day of Dashain, and that Ghatasthapana is a normal day."
+  ],
+  "cost_usd": 0.021306,
+  "tokens": {
+   "input": 10238,
+   "output": 83,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c060": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02071,
+  "tokens": {
+   "input": 10230,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ }
+}
