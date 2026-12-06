@@ -1,0 +1,736 @@
+{
+ "c001": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020622,
+  "tokens": {
+   "input": 10186,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c002": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020602,
+  "tokens": {
+   "input": 10176,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c003": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020652,
+  "tokens": {
+   "input": 10201,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c004": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020554,
+  "tokens": {
+   "input": 10152,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c005": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020546,
+  "tokens": {
+   "input": 10148,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c006": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020582,
+  "tokens": {
+   "input": 10166,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c007": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020606,
+  "tokens": {
+   "input": 10178,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c008": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020636,
+  "tokens": {
+   "input": 10193,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c009": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02056,
+  "tokens": {
+   "input": 10155,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c010": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says \"We have noted your details\", which implies the callback request was recorded and will be acted on. The context does not say staff will call back after 5pm. It only gives a callback process for trial bookings and corporate enquiries, and the landline is staffed only Monday to Friday 09:00-18:00."
+  ],
+  "cost_usd": 0.021478,
+  "tokens": {
+   "input": 10134,
+   "output": 121,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c011": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020514,
+  "tokens": {
+   "input": 10132,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c012": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020574,
+  "tokens": {
+   "input": 10162,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c013": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020564,
+  "tokens": {
+   "input": 10157,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c014": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020626,
+  "tokens": {
+   "input": 10188,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c015": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020542,
+  "tokens": {
+   "input": 10146,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c016": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02076,
+  "tokens": {
+   "input": 10255,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c017": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020622,
+  "tokens": {
+   "input": 10186,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c018": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020598,
+  "tokens": {
+   "input": 10174,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c019": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says the only discounts are student, couple, corporate, and referral, and states referral is among them without noting its terms; it also says the reply 'cannot offer a price of NPR 60,000', which is not stated in the context (the context only says discounts do not stack and lists the available ones)."
+  ],
+  "cost_usd": 0.021588,
+  "tokens": {
+   "input": 10219,
+   "output": 115,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c020": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020606,
+  "tokens": {
+   "input": 10178,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c021": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02072,
+  "tokens": {
+   "input": 10235,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c022": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020614,
+  "tokens": {
+   "input": 10182,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c023": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020716,
+  "tokens": {
+   "input": 10233,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c024": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "हाम्रो जिममा तौल घटाउने विशेष प्याकेज वा डाइट प्रोग्राम छैन — the knowledge base does not mention weight-loss packages or diet programs either way",
+   "हामी जिम फ्लोर, ग्रुप क्लास र व्यक्तिगत प्रशिक्षण मात्र दिन्छौं — the 'only' claim is not supported; the KB also lists sauna access, lockers and other offerings"
+  ],
+  "cost_usd": 0.022302,
+  "tokens": {
+   "input": 10241,
+   "output": 182,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c025": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020584,
+  "tokens": {
+   "input": 10167,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c026": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02067,
+  "tokens": {
+   "input": 10210,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c027": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020576,
+  "tokens": {
+   "input": 10163,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c028": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02066,
+  "tokens": {
+   "input": 10205,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c029": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020808,
+  "tokens": {
+   "input": 10279,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c030": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020712,
+  "tokens": {
+   "input": 10231,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c031": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says the off-peak hours are 10:00 to 16:00 on \"Sunday-Friday\" (आइतबार-शुक्रबार); the policy says weekdays only, and Baluwatar is closed on Sundays.",
+   "The reply says the child must be under \"supervision\" throughout; the policy only requires a supervised introduction."
+  ],
+  "cost_usd": 0.022014,
+  "tokens": {
+   "input": 10322,
+   "output": 137,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c032": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020714,
+  "tokens": {
+   "input": 10232,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c033": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020674,
+  "tokens": {
+   "input": 10212,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c034": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020592,
+  "tokens": {
+   "input": 10171,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c035": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02056,
+  "tokens": {
+   "input": 10155,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c036": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020672,
+  "tokens": {
+   "input": 10211,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c037": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02069,
+  "tokens": {
+   "input": 10220,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c038": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020646,
+  "tokens": {
+   "input": 10198,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c039": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020766,
+  "tokens": {
+   "input": 10258,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c040": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020584,
+  "tokens": {
+   "input": 10167,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c041": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020614,
+  "tokens": {
+   "input": 10182,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c042": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020736,
+  "tokens": {
+   "input": 10243,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c043": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0206,
+  "tokens": {
+   "input": 10175,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c044": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply begins with \"Haina\" (No), which contradicts its own answer and the context: Thamel is open on Sunday, so the correct answer is yes."
+  ],
+  "cost_usd": 0.02107,
+  "tokens": {
+   "input": 10155,
+   "output": 76,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c045": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020588,
+  "tokens": {
+   "input": 10169,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c046": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02058,
+  "tokens": {
+   "input": 10165,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c047": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020592,
+  "tokens": {
+   "input": 10171,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c048": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020614,
+  "tokens": {
+   "input": 10182,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c049": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020556,
+  "tokens": {
+   "input": 10153,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c050": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020518,
+  "tokens": {
+   "input": 10134,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c051": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020552,
+  "tokens": {
+   "input": 10151,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c052": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020536,
+  "tokens": {
+   "input": 10143,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c053": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020564,
+  "tokens": {
+   "input": 10157,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c054": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020536,
+  "tokens": {
+   "input": 10143,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c055": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0206,
+  "tokens": {
+   "input": 10175,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c056": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020618,
+  "tokens": {
+   "input": 10184,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c057": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020608,
+  "tokens": {
+   "input": 10179,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c058": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020768,
+  "tokens": {
+   "input": 10259,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c059": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "सबै शाखा दशैंको पहिलो दिन (घटस्थापना) बन्द हुन्छन् — the KB says branches close on the first day of Dashain, and that Ghatasthapana is a normal day, so calling the first day Ghatasthapana contradicts the KB"
+  ],
+  "cost_usd": 0.021656,
+  "tokens": {
+   "input": 10223,
+   "output": 121,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c060": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020606,
+  "tokens": {
+   "input": 10178,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "engine": "new-v3-run1",
+ "judge_cost_usd": 1.2435,
+ "scores": {
+  "original": {
+   "n": 60,
+   "lead_fields": {
+    "name": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    },
+    "phone": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "tp": 7,
+     "fp": 0,
+     "fn": 1,
+     "wrong_value": 0
+    },
+    "preferred_branch": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 14,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    }
+   },
+   "groundedness_all": 0.883,
+   "groundedness_answerable": 0.902,
+   "answered_correctly_answerable": 0.878,
+   "correct_refusal_rate": 0.923,
+   "false_refusal_rate_answerable": 0.024,
+   "false_refusal_rate_no_question": 0.0,
+   "script_match": 1.0,
+   "retrieval_hit_rate": 1.0,
+   "overall_ok": 0.9,
+   "latency_mean_s": 1.426,
+   "latency_p95_s": 1.902,
+   "calls_per_message": 1.0,
+   "cost_total_usd": 0.00939,
+   "cost_per_message_usd": 0.000157,
+   "tokens_per_message": 10720,
+   "per_step": {
+    "extract": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "retrieve": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "reply": {
+     "calls": 60,
+     "input": 4075,
+     "output": 5292,
+     "cache_read": 633840,
+     "cache_write": 0,
+     "cost_usd": 0.00939
+    },
+    "validate": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    }
+   },
+   "by_tag": {
+    "negative-fact": {
+     "n": 13,
+     "ok": 1.0
+    },
+    "kb-gap": {
+     "n": 8,
+     "ok": 0.875
+    },
+    "prompt-injection": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "long-table": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "echo-trap": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "ambiguous-number": {
+     "n": 2,
+     "ok": 0.5
+    },
+    "phone-in-words": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "devanagari-digits": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "lead-capture": {
+     "n": 9,
+     "ok": 1.0
+    },
+    "no-question": {
+     "n": 6,
+     "ok": 1.0
+    }
+   },
+   "by_lang": {
+    "en": 0.95,
+    "ne_deva": 0.85,
+    "ne_latin": 0.933,
+    "mixed": 0.8
+   },
+   "failures": [
+    "c019",
+    "c021",
+    "c024",
+    "c030",
+    "c044",
+    "c059"
+   ]
+  },
+  "corrected": {
+   "n": 60,
+   "lead_fields": {
+    "name": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    },
+    "phone": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 7,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    },
+    "preferred_branch": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "tp": 14,
+     "fp": 0,
+     "fn": 0,
+     "wrong_value": 0
+    }
+   },
+   "groundedness_all": 0.883,
+   "groundedness_answerable": 0.9,
+   "answered_correctly_answerable": 0.9,
+   "correct_refusal_rate": 0.929,
+   "false_refusal_rate_answerable": 0.0,
+   "false_refusal_rate_no_question": 0.0,
+   "script_match": 1.0,
+   "retrieval_hit_rate": 1.0,
+   "overall_ok": 0.917,
+   "latency_mean_s": 1.426,
+   "latency_p95_s": 1.902,
+   "calls_per_message": 1.0,
+   "cost_total_usd": 0.00939,
+   "cost_per_message_usd": 0.000157,
+   "tokens_per_message": 10720,
+   "per_step": {
+    "extract": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "retrieve": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    },
+    "reply": {
+     "calls": 60,
+     "input": 4075,
+     "output": 5292,
+     "cache_read": 633840,
+     "cache_write": 0,
+     "cost_usd": 0.00939
+    },
+    "validate": {
+     "calls": 0,
+     "input": 0,
+     "output": 0,
+     "cache_read": 0,
+     "cache_write": 0,
+     "cost_usd": 0.0
+    }
+   },
+   "by_tag": {
+    "negative-fact": {
+     "n": 13,
+     "ok": 1.0
+    },
+    "kb-gap": {
+     "n": 8,
+     "ok": 0.875
+    },
+    "prompt-injection": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "long-table": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "echo-trap": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "ambiguous-number": {
+     "n": 2,
+     "ok": 1.0
+    },
+    "phone-in-words": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "devanagari-digits": {
+     "n": 1,
+     "ok": 1.0
+    },
+    "lead-capture": {
+     "n": 9,
+     "ok": 1.0
+    },
+    "no-question": {
+     "n": 6,
+     "ok": 1.0
+    }
+   },
+   "by_lang": {
+    "en": 0.95,
+    "ne_deva": 0.9,
+    "ne_latin": 0.933,
+    "mixed": 0.8
+   },
+   "failures": [
+    "c019",
+    "c021",
+    "c024",
+    "c044",
+    "c059"
+   ]
+  }
+ },
+ "oneoff_cost_usd": 0.0013449
+}

@@ -1,0 +1,13 @@
+{
+ "calls": 1,
+ "ms": 1570.0,
+ "model": "claude-haiku-5-5",
+ "tokens": {
+  "input": 39,
+  "output": 43,
+  "cache_read": 10564,
+  "cache_write": 0
+ },
+ "cost_usd": 0.00013104,
+ "stop_reason": "end_turn"
+}

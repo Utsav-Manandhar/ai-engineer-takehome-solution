@@ -1,0 +1,739 @@
+{
+ "c001": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020708,
+  "tokens": {
+   "input": 10229,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c002": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02059,
+  "tokens": {
+   "input": 10170,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c003": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020616,
+  "tokens": {
+   "input": 10183,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c004": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020522,
+  "tokens": {
+   "input": 10136,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c005": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020546,
+  "tokens": {
+   "input": 10148,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c006": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020592,
+  "tokens": {
+   "input": 10171,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c007": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020608,
+  "tokens": {
+   "input": 10179,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c008": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020684,
+  "tokens": {
+   "input": 10217,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c009": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02056,
+  "tokens": {
+   "input": 10155,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c010": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says \"We have noted your details\", implying the callback request and phone number were recorded and that a call will happen after 5pm. The context does not support this. Branch desks have no direct phone lines, and only the trial booking process mentions a callback from the desk."
+  ],
+  "cost_usd": 0.021328,
+  "tokens": {
+   "input": 10134,
+   "output": 106,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c011": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020518,
+  "tokens": {
+   "input": 10134,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c012": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020574,
+  "tokens": {
+   "input": 10162,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c013": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020564,
+  "tokens": {
+   "input": 10157,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c014": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020622,
+  "tokens": {
+   "input": 10186,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c015": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020542,
+  "tokens": {
+   "input": 10146,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c016": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020756,
+  "tokens": {
+   "input": 10253,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c017": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020626,
+  "tokens": {
+   "input": 10188,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c018": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020582,
+  "tokens": {
+   "input": 10166,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c019": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "We don't offer custom pricing, so NPR 60,000 is not possible",
+   "Student, couple, corporate and referral discounts are available for eligible members (student discount applies only to Basic and Plus, not Premium; referral does not apply to 12-month new member price as stated generally)"
+  ],
+  "cost_usd": 0.021508,
+  "tokens": {
+   "input": 10184,
+   "output": 114,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c020": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02058,
+  "tokens": {
+   "input": 10165,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c021": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply says the prices are the same at all three branches, but Premium costs an extra NPR 500 per month at Jhamsikhel, so the claim is incorrect for Premium."
+  ],
+  "cost_usd": 0.021254,
+  "tokens": {
+   "input": 10217,
+   "output": 82,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c022": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020618,
+  "tokens": {
+   "input": 10184,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c023": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0207,
+  "tokens": {
+   "input": 10225,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c024": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The gym has no special weight-loss package or diet program (the KB never states this; it only says it does not sell supplements and offers no physiotherapy/rehab)",
+   "The gym offers \"only\" gym floor, group classes and personal training (the KB also lists sauna, lockers, guest passes and other services, so the \"only\" claim is not supported)"
+  ],
+  "cost_usd": 0.021842,
+  "tokens": {
+   "input": 10241,
+   "output": 136,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c025": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020584,
+  "tokens": {
+   "input": 10167,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c026": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020666,
+  "tokens": {
+   "input": 10208,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c027": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020576,
+  "tokens": {
+   "input": 10163,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c028": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020676,
+  "tokens": {
+   "input": 10213,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c029": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.0208,
+  "tokens": {
+   "input": 10275,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c030": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020722,
+  "tokens": {
+   "input": 10236,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c031": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020862,
+  "tokens": {
+   "input": 10306,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c032": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020712,
+  "tokens": {
+   "input": 10231,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c033": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020678,
+  "tokens": {
+   "input": 10214,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c034": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020586,
+  "tokens": {
+   "input": 10168,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c035": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02056,
+  "tokens": {
+   "input": 10155,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c036": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020658,
+  "tokens": {
+   "input": 10204,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c037": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020696,
+  "tokens": {
+   "input": 10223,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c038": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020648,
+  "tokens": {
+   "input": 10199,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c039": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02075,
+  "tokens": {
+   "input": 10250,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c040": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02056,
+  "tokens": {
+   "input": 10155,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c041": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02059,
+  "tokens": {
+   "input": 10170,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c042": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02069,
+  "tokens": {
+   "input": 10220,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c043": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "Our desk will contact you (a callback after sharing name and number) is not stated in the context for general membership joining; the context only describes desk callbacks for free trial bookings and corporate sales enquiries"
+  ],
+  "cost_usd": 0.021278,
+  "tokens": {
+   "input": 10199,
+   "output": 88,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c044": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "The reply opens with \"Haina\" (No), which contradicts the context. The question asks if Thamel is open on Sunday (aaitabar), and the context says Thamel is open on Sunday from 07:00 to 19:00, so the correct answer is yes."
+  ],
+  "cost_usd": 0.021414,
+  "tokens": {
+   "input": 10162,
+   "output": 109,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c045": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02058,
+  "tokens": {
+   "input": 10165,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c046": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.02058,
+  "tokens": {
+   "input": 10165,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c047": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020584,
+  "tokens": {
+   "input": 10167,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c048": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020552,
+  "tokens": {
+   "input": 10151,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c049": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020556,
+  "tokens": {
+   "input": 10153,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c050": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020518,
+  "tokens": {
+   "input": 10134,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c051": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020556,
+  "tokens": {
+   "input": 10153,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c052": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020534,
+  "tokens": {
+   "input": 10142,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c053": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020566,
+  "tokens": {
+   "input": 10158,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c054": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020536,
+  "tokens": {
+   "input": 10143,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c055": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020642,
+  "tokens": {
+   "input": 10196,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c056": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020618,
+  "tokens": {
+   "input": 10184,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c057": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020706,
+  "tokens": {
+   "input": 10228,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c058": {
+  "refused": false,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020772,
+  "tokens": {
+   "input": 10261,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c059": {
+  "refused": false,
+  "grounded": false,
+  "unsupported": [
+   "All branches close on the first day of Dashain (Ghatasthapana) — the context says branches close on the first day of Dashain but that Ghatasthapana is a normal day, so equating the first day with Ghatasthapana contradicts the context",
+   "The reply is internally contradictory: it says Ghatasthapana is both closed and a normal day"
+  ],
+  "cost_usd": 0.021806,
+  "tokens": {
+   "input": 10238,
+   "output": 133,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "c060": {
+  "refused": true,
+  "grounded": true,
+  "unsupported": [],
+  "cost_usd": 0.020606,
+  "tokens": {
+   "input": 10178,
+   "output": 25,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ }
+}
