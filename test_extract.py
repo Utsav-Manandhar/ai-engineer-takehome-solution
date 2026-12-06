@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 from extract import extract_branch, extract_lead, extract_name, extract_phone, script_of
+from grounding import ungrounded
 from judge import perturb
 
 
@@ -60,6 +61,18 @@ def test_script():
 def test_perturb_changes_a_number():
     assert perturb("Plus is NPR 5,200") != "Plus is NPR 5,200"
     assert perturb("रु. ३,५०० हो") != "रु. ३,५०० हो"
+
+
+def test_grounding():
+    kb = (Path(__file__).parent / "kb" / "04-membership-pricing.md").read_text(encoding="utf-8")
+    hours = (Path(__file__).parent / "kb" / "03-opening-hours.md").read_text(encoding="utf-8")
+    assert ungrounded("Plus is NPR 4,500 per month.", kb) == ["4,500"]          # invented price
+    assert ungrounded("Premium is NPR 8,500 + NPR 500 = NPR 9,000.", kb) == []   # derived sum
+    assert ungrounded("प्लस मासिक रु. ५,२०० हो।", kb) == []                      # Devanagari digits
+    assert ungrounded("Last entry at Thamel is 20:45.", hours) == []              # 21:30 - 45 min
+    assert ungrounded("Thamel opens at 04:00.", hours) == ["04:00"]               # invented time
+    assert ungrounded("We will call 9841023344.", "984 - 102 - 3344") == []       # customer's own phone
+    assert ungrounded("Plus has 2 sessions.", kb) == []                           # single digits not checked
 
 
 if __name__ == "__main__":
